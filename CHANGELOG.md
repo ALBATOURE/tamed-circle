@@ -2,3 +2,4 @@
 
 - 2025-11-25: add pinata upload helper
 - 2025-11-25: update contract compiler
+- 2025-11-27: wire up wallet connect
