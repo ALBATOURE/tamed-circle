@@ -6,3 +6,4 @@
 - 2025-11-30: add batch mint support
 - 2025-11-30: optimize tokenURI loop
 - 2025-12-03: update license headers
+- 2025-12-03: configure hardhat network
