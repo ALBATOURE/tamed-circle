@@ -10,3 +10,4 @@
 - 2025-12-03: configure hardhat network
 - 2025-12-05: add CI workflow
 - 2025-12-05: optimize tokenURI loop
+- 2025-12-06: document deployment steps
