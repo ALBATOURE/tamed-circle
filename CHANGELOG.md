@@ -11,3 +11,4 @@
 - 2025-12-05: add CI workflow
 - 2025-12-05: optimize tokenURI loop
 - 2025-12-06: document deployment steps
+- 2025-12-11: add tests for the allowlist
